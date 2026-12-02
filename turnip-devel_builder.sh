@@ -16,7 +16,6 @@ driver="vulkan.turnip.so"
 base_patches=(
         "CCU-oldMR43899;../../patches/CCU.patch;"
 		"init;merge_requests/45548;"
-		"ib2;merge_requests/46146;"
 		"util;merge_requests/46572;"
 		"MSRTT;merge_requests/46935;"
 		"earlyz;merge_requests/46926;"
