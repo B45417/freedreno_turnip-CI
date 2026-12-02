@@ -18,8 +18,8 @@ base_patches=(
 		"init;merge_requests/45548;"
 		"ib2;merge_requests/46146;"
 		"util;merge_requests/46572;"
-		"align;merge_requests/46909;"
-		"ubwc;merge_requests/46796;"
+		"MSRTT;merge_requests/46935;"
+		"earlyz;merge_requests/46926;"
 		#"tess;merge_requests/46729;"
 )
 experimental_patches=(
