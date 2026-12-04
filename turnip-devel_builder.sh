@@ -15,12 +15,12 @@ driver="vulkan.turnip.so"
 #array of string => commit/branch;patch args (ex --reverse)
 base_patches=(
         "CCU-oldMR43899;../../patches/CCU.patch;"
+		"preemption;merge_requests/45094;"
 		"init;merge_requests/45548;"
 		"util;merge_requests/46572;"
 		"raster;merge_requests/46998;"
 		"buffer;merge_requests/47049;"
 		"clear;merge_requests/47041;"
-		"preemption;merge_requests/45094;"
 		#"tess;merge_requests/46729;"
 )
 experimental_patches=(
