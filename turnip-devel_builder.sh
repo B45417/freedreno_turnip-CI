@@ -17,6 +17,7 @@ base_patches=(
         "CCU-oldMR43899;../../patches/CCU.patch;"
 		"util;merge_requests/46572;"
 		"raster;merge_requests/46998;"
+		"lrz;merge_requests/47371;"
 )
 experimental_patches=(
         #"force_sysmem_no_autotuner;../../patches/force_sysmem_no_autotuner.patch;"
