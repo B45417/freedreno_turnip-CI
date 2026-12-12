@@ -15,16 +15,12 @@ driver="vulkan.turnip.so"
 #array of string => commit/branch;patch args (ex --reverse)
 base_patches=(
         "CCU-oldMR43899;../../patches/CCU.patch;"
+		"gmem;merge_requests/45904;--reverse"
 		"util;merge_requests/46572;"
 		"raster;merge_requests/46998;"
 		"lrz;merge_requests/47371;"
-		"vmbind;merge_requests/47011;--reverse"
-		"buffer;merge_requests/47049;--reverse"
-		"vkgraphics;merge_requests/46833;--reverse"
 )
 experimental_patches=(
-        "spirv;merge_requests/47239;--reverse"
-		"ir3;merge_requests/46598;--reverse"
         #"force_sysmem_no_autotuner;../../patches/force_sysmem_no_autotuner.patch;"
 )
 failed_patches=()
