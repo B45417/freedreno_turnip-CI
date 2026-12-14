@@ -20,7 +20,7 @@ base_patches=(
 		"lrz_atch;merge_requests/47417;"
 		"lrz_clr;merge_requests/47371;"
 		"dyndesc;merge_requests/47374;"
-		"CS;merge_requests/47379;"
+		#"CS;merge_requests/47379;"
 )
 experimental_patches=(
         #"force_sysmem_no_autotuner;../../patches/force_sysmem_no_autotuner.patch;"
