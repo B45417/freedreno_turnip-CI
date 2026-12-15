@@ -6,9 +6,9 @@ nocolor='\033[0m'
 deps="meson ninja unzip curl pip flex bison zip git"
 workdir="$(pwd)/turnip_workdir"
 packagedir="$workdir/turnip_module"
-ndkver="android-ndk-r29"
-sdkver="36"
-cver="34"
+ndkver="android-ndk-r30"
+sdkver="37"
+cver="37"
 mesasrc="https://gitlab.freedesktop.org/mesa/mesa.git"
 driver="vulkan.turnip.so"
 
@@ -21,7 +21,8 @@ base_patches=(
 		"lrz_clr;merge_requests/47371;"
 		"lrz_inpt;merge_requests/47429;"
 		"dyndesc;merge_requests/47374;"
-		#"CS;merge_requests/47379;"
+		"sparse;merge_requests/47479;"
+		"res;merge_requests/47454;"
 )
 experimental_patches=(
         #"force_sysmem_no_autotuner;../../patches/force_sysmem_no_autotuner.patch;"
@@ -99,11 +100,11 @@ prepare_workdir(){
 		git clone --depth=1 "$mesasrc" "$workdir/mesa"
 		cd mesa
 		
-		echo "Applying Android/NDK r29 fixes..."
-        sed -i 's/typedef const native_handle_t\* buffer_handle_t;/typedef void* buffer_handle_t;/g' include/android_stub/cutils/native_handle.h || true
-    	sed -i 's/, hnd->handle/, (void *)hnd->handle/g' src/util/u_gralloc/u_gralloc_fallback.c || true
-   		sed -i -E 's/([a-z_]+)->handle->/((const native_handle_t *)\1->handle)->/g' src/vulkan/runtime/vk_android.c || true
-    	sed -i 's/anb->handle->/((const native_handle_t *)anb->handle)->/g' src/vulkan/runtime/vk_android.c || true
+		#echo "Applying Android/NDK r29 fixes..."
+        #sed -i 's/typedef const native_handle_t\* buffer_handle_t;/typedef void* buffer_handle_t;/g' include/android_stub/cutils/native_handle.h || true
+    	#sed -i 's/, hnd->handle/, (void *)hnd->handle/g' src/util/u_gralloc/u_gralloc_fallback.c || true
+   		#sed -i -E 's/([a-z_]+)->handle->/((const native_handle_t *)\1->handle)->/g' src/vulkan/runtime/vk_android.c || true
+    	#sed -i 's/anb->handle->/((const native_handle_t *)anb->handle)->/g' src/vulkan/runtime/vk_android.c || true
 		
 		commit_short=$(git rev-parse --short HEAD)
 		commit=$(git rev-parse HEAD)
