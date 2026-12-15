@@ -19,6 +19,7 @@ base_patches=(
 		"raster;merge_requests/46998;"
 		"lrz_atch;merge_requests/47417;"
 		"lrz_clr;merge_requests/47371;"
+		"lrz_inpt;merge_requests/47429;"
 		"dyndesc;merge_requests/47374;"
 		#"CS;merge_requests/47379;"
 )
