@@ -18,7 +18,7 @@ base_patches=(
 		"gmem;merge_requests/45904;--reverse"
 		"lrz_atch;merge_requests/47417;"
 		"lrz_clr;merge_requests/47371;"
-		"sprsres;merge_requests/47479;"
+		#"sprsres;merge_requests/47479;"
 )
 experimental_patches=(
         #"force_sysmem_no_autotuner;../../patches/force_sysmem_no_autotuner.patch;"
