@@ -16,11 +16,9 @@ driver="vulkan.turnip.so"
 base_patches=(
         #"CCU-oldMR43899;../../patches/CCU.patch;"
 		"gmem;merge_requests/45904;--reverse"
-		"raster;merge_requests/46998;"
 		"lrz_atch;merge_requests/47417;"
 		"lrz_clr;merge_requests/47371;"
-		"sparse;merge_requests/47479;"
-		"res;merge_requests/47454;"
+		"sprsres;merge_requests/47479;"
 )
 experimental_patches=(
         #"force_sysmem_no_autotuner;../../patches/force_sysmem_no_autotuner.patch;"
