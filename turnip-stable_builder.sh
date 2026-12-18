@@ -6,10 +6,10 @@ nocolor='\033[0m'
 deps="meson ninja unzip curl pip flex bison zip git"
 workdir="$(pwd)/turnip_workdir"
 packagedir="$workdir/turnip_module"
-ndkver="android-ndk-r29"
-sdkver="36"
+ndkver="android-ndk-r27"
+sdkver="34"
 cver="34"
-mesaver="26.3.2"
+mesaver="25.1.9"
 mesadir="mesa-$mesaver"
 mesasrc="https://archive.mesa3d.org/$mesadir.tar.xz"
 driver="vulkan.turnip.so"
@@ -96,11 +96,11 @@ prepare_workdir(){
 		tar -xf mesa.tar.xz
 		cd $mesadir
 		
-		echo "Applying Android/NDK r29 fixes..."
-        sed -i 's/typedef const native_handle_t\* buffer_handle_t;/typedef void* buffer_handle_t;/g' include/android_stub/cutils/native_handle.h || true
-    	sed -i 's/, hnd->handle/, (void *)hnd->handle/g' src/util/u_gralloc/u_gralloc_fallback.c || true
-   		sed -i -E 's/([a-z_]+)->handle->/((const native_handle_t *)\1->handle)->/g' src/vulkan/runtime/vk_android.c || true
-    	sed -i 's/anb->handle->/((const native_handle_t *)anb->handle)->/g' src/vulkan/runtime/vk_android.c || true
+		#echo "Applying Android/NDK r29 fixes..."
+        #sed -i 's/typedef const native_handle_t\* buffer_handle_t;/typedef void* buffer_handle_t;/g' include/android_stub/cutils/native_handle.h || true
+    	#sed -i 's/, hnd->handle/, (void *)hnd->handle/g' src/util/u_gralloc/u_gralloc_fallback.c || true
+   		#sed -i -E 's/([a-z_]+)->handle->/((const native_handle_t *)\1->handle)->/g' src/vulkan/runtime/vk_android.c || true
+    	#sed -i 's/anb->handle->/((const native_handle_t *)anb->handle)->/g' src/vulkan/runtime/vk_android.c || true
 		
 		mesa_version=$(cat VERSION | xargs)
 		version=$(awk -F'COMPLETE VK_MAKE_API_VERSION(|\n#define)' '{print $2}' <<< $(cat include/vulkan/vulkan_core.h) | xargs)
