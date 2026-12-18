@@ -19,6 +19,7 @@ base_patches=(
 		"lrz_atch;merge_requests/47417;"
 		"lrz_clr;merge_requests/47371;"
 		"gmem;merge_requests/47521;"
+		"pipeline;merge_requests/47572;"
 		#"sprsres;merge_requests/47479;"
 )
 experimental_patches=(
