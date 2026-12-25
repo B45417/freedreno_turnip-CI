@@ -20,7 +20,7 @@ base_patches=(
 		"pipeline;merge_requests/47572;"
 		"shared;merge_requests/47740;"
 		"sprsres;merge_requests/47479;"
-		"rollover;merge_requests/47741;"
+		#"rollover;merge_requests/47741;"
 )
 experimental_patches=(
         #"force_sysmem_no_autotuner;../../patches/force_sysmem_no_autotuner.patch;"
