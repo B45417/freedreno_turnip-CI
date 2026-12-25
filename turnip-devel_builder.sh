@@ -14,11 +14,9 @@ driver="vulkan.turnip.so"
 
 #array of string => commit/branch;patch args (ex --reverse)
 base_patches=(
-        #"CCU-oldMR43899;../../patches/CCU.patch;"
 		"occlusion;merge_requests/45904;--reverse"
 		"lrz_atch;merge_requests/47417;"
 		"lrz_clr;merge_requests/47371;"
-		"gmem;merge_requests/47521;"
 		"pipeline;merge_requests/47572;"
 		"shared;merge_requests/47740;"
 		"sprsres;merge_requests/47479;"
