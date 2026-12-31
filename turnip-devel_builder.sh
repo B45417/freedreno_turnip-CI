@@ -21,7 +21,7 @@ base_patches=(
 		"shared;merge_requests/47740;"
 		"sprsres;merge_requests/47479;"
 		"rollover;merge_requests/47741;"
-		"wkref;merge_requests/47886;"
+		#"wkref;merge_requests/47886;"
 )
 experimental_patches=(
         #"force_sysmem_no_autotuner;../../patches/force_sysmem_no_autotuner.patch;"
