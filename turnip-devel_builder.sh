@@ -20,7 +20,7 @@ base_patches=(
 		"pipeline;merge_requests/47572;"
 		"shared;merge_requests/47740;"
 		"sprsres;merge_requests/47479;"
-		"rollover;merge_requests/47741;"
+		#"rollover;merge_requests/47741;"
 		#"wkref;merge_requests/47886;"
 )
 experimental_patches=(
